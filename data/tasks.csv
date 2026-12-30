@@ -1,0 +1,11 @@
+﻿task_id,name,duration_min,deadline_min,priority,required_skill,dependencies
+T001,UI Design,90,660,5,design,
+T002,Database Setup,90,660,4,database,
+T003,API Development,150,840,5,backend,T002
+T004,Frontend Development,120,840,4,frontend,T001
+T005,Authentication Module,90,840,3,backend,T003
+T006,Frontend Integration,90,870,4,frontend,T003|T004
+T007,System Testing,120,960,5,testing,T005|T006
+T008,Documentation,60,1020,2,documentation,T001
+T009,API Testing,60,840,3,testing,T003
+T010,UI Improvements,60,1020,2,frontend,T004

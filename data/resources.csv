@@ -1,0 +1,5 @@
+﻿resource_id,name,skills,shift_start_min,shift_end_min
+R001,Designer,design|frontend,540,1020
+R002,Backend Developer,backend|database,540,1020
+R003,Full Stack Developer,frontend|backend,600,1080
+R004,QA Engineer,testing|documentation,540,1080
